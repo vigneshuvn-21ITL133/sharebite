@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+  font-family: "DM Sans", sans-serif;
+}
+
+
+.nav-container {
+  display: flex;
+  width: auto;
+  height: 130px;
+  align-items: center;
+}
+
+
+.icon-container a img {
+  width: 220px;
+  height: 260px;
+}
+
+.login-container {
+  display: flex;
+  padding-left: 200px;
+  gap: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  padding-left: 120px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: rgb(36, 36, 36);
+  font-weight: 500;
+}
+
+
+.nav-menu a:hover{
+  text-decoration:underline;
+}
+
+.login-btn {
+    padding:10px 20px;
+    color:green;
+    text-decoration:none;
+    border-radius:20px;
+    border: 1px solid green;
+
+}
+
+.signup-btn {
+    padding:10px 20px;
+    background-color:green;
+    color:white;
+    text-decoration:none;
+    border-radius:20px;
+}
+
+.content-container{
+  display: flex;
+  height: 600px;
+  flex-direction: column;
+  background-image: url(./ASSETS/homebackground.png);
+ background-size: cover;
+ background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.details-container{
+  padding-left: 40px;
+  padding-top: 40px;
+}
+
+.heading-content h1{
+  font-size: 2.5rem;
+}
+
+.heading-content span{
+  color: green;
+}
+
+.button-content{
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.donate-btn{
+   padding-bottom: 10px;
+  padding-top: 10px;
+  padding-right: 30px;
+  padding-left: 30px;
+  border-radius: 20px;
+  border: none;
+  background-color: green;
+  color: aliceblue;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.Request-btn{
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-right: 30px;
+  padding-left: 30px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.donate-btn-aln{
+  display: flex;
+  align-items: center;
+}
+
+.Request-btn-aln{
+  display: flex;
+   align-items: center;
+}
+
+.icon-details{
+  width: 500px;
+  height: auto;
+  margin-top: 40px;
+  display: flex;
+  gap: 10px;
+}
+
+.icon-details h2{
+  font-size: 15px;
+}
+
+.icon-details-types{
+   display: flex;
+   gap: 15px;
+   align-items: center;
+   backdrop-filter: blur(10px);
+}
+
+.green-board{
+  margin-top: 50px;
+  width: 800px;
+  height: 40px;
+  justify-self: center;
+  background-image: linear-gradient(white,rgb(15, 249, 15));
+  text-align: center;
+  border-radius: 20px;
+  color: green;
+}

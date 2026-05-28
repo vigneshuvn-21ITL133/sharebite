@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    font-family: "DM Sans", sans-serif;
+}
+
+
+.nav-container {
+    display: flex;
+    width: auto;
+    height: 130px;
+    align-items: center;
+}
+
+
+.icon-container a img {
+    width: 220px;
+    height: 250px;
+}
+
+.login-container {
+    display: flex;
+    padding-left: 200px;
+    gap: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding-left: 120px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: rgb(36, 36, 36);
+    font-weight: 500;
+}
+
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    padding:10px 20px;
+    color:green;
+    text-decoration:none;
+    border-radius:20px;
+    border: 1px solid green;
+}
+
+.signup-btn {
+    padding:10px 20px;
+    background-color:green;
+    color:white;
+    text-decoration:none;
+    border-radius:20px;
+}
+
+
+.content-container {
+    margin-top: 40px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    background-image: url(../ASSETS/aboutus.png);
+    background-size: contain;
+    background-position-x: right 15%;
+    background-repeat: no-repeat;
+
+}
+
+
+.details {
+    padding-left: 100px;
+    padding-top: 30px;
+}
+
+
+.details p{
+    line-height: 30px;
+}
+
+.points {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.items {
+    display: flex;
+    gap: 20px;
+}
+
+.icon-details{
+  width: auto;
+  height: auto;
+  margin-top: 40px;
+  display: flex;
+  gap: 30px;
+  background-color: beige;
+  justify-content: space-around;
+  
+  
+}
+
+.icon-details h2{
+  font-size: 1.5rem;
+  color: #48A111;
+}
+
+.icon-details-types{
+   display: flex;
+   align-items: center;
+   backdrop-filter: blur(10px);
+   gap: 10px;
+   /* padding-left: 100px;
+   padding-right: 100px; */
+}
